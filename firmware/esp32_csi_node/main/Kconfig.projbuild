@@ -1,0 +1,36 @@
+menu "ESP32 CSI Node Configuration"
+    config CSI_NODE_ID
+        int "Node ID (0, 1, or 2)"
+        range 0 2
+        default 0
+
+    config CSI_WIFI_SSID
+        string "Mobile Hotspot SSID"
+        default "MyHotspot"
+
+    config CSI_WIFI_PASSWORD
+        string "Mobile Hotspot Password"
+        default "password123"
+
+    config CSI_TARGET_RATE_HZ
+        int "Target CSI Excitation Rate (Hz)"
+        range 10 100
+        default 50
+
+    choice CSI_TRANSPORT_MODE
+        prompt "CSI Transport Mode"
+        default CSI_TRANSPORT_USB_SERIAL
+        config CSI_TRANSPORT_USB_SERIAL
+            bool "USB Serial (COBS @ 921600 baud)"
+        config CSI_TRANSPORT_UDP_UNICAST
+            bool "UDP Unicast (to Gateway/Host IP)"
+    endchoice
+
+    config CSI_UDP_DEST_PORT
+        int "UDP Destination Port"
+        default 5500
+
+    config CSI_FORCE_GAIN_LOCK
+        bool "Lock AGC/FFT gain after 200 baseline packets"
+        default n
+endmenu

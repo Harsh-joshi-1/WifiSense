@@ -1,0 +1,26 @@
+# Python & Virtual Environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Secrets & Local Config
+.env
+
+# Training Data, Videos, Model Weights & Outputs (Do NOT upload)
+data/
+artifacts/
+runs/
+reports/
+*.h5
+*.mp4
+*.pt
+*.onnx
+*.pdf
+
+# ESP-IDF Build Artifacts
+firmware/esp32_csi_node/build/
+firmware/esp32_csi_node/managed_components/
+firmware/esp32_csi_node/sdkconfig
+firmware/esp32_csi_node/sdkconfig.old

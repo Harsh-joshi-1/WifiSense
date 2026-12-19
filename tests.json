@@ -1,0 +1,6 @@
+{
+  "phase": 1,
+  "suites": {
+    "phase1_protocol": "tests/test_phase1_protocol.py"
+  }
+}
