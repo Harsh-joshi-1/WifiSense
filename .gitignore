@@ -5,8 +5,9 @@ __pycache__/
 *.py[cod]
 .pytest_cache/
 
-# Secrets & Local Config
+# Secrets, Prompts & Local Config
 .env
+*prompt*.md
 
 # Training Data, Videos, Model Weights & Outputs (Do NOT upload)
 data/
